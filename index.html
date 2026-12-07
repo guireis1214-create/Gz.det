@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MenuFlow — Gestão para restaurantes</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div id="loginScreen" class="login-wrap">
+  <div class="login-card"><img class="brand-logo login-logo" src="/logo.webp" alt="MenuFlow"><h1>MenuFlow</h1><p class="muted">Gestão inteligente para restaurantes</p>
+  <div class="role-switch"><button type="button" id="adminMode" class="secondary">Restaurante</button><button type="button" id="platformMode" class="secondary">Admin MenuFlow</button></div><button type="button" id="restaurantRequestBtn" class="secondary full">Cadastrar estabelecimento</button><form id="loginForm"><label>Usuário ou e-mail</label><input id="username" placeholder="seu@email.com" required>
+  <label>Senha</label><input id="password" type="password"  required>
+  <button class="primary full">Entrar no sistema</button><p id="loginHint" class="hint">Use seu e-mail e senha cadastrados.</p><p id="loginError" class="error"></p></form></div>
+</div>
+<div id="platformScreen" class="client-screen hidden"><header class="client-header"><img src="/logo.webp" alt="MenuFlow"><div><h2>MenuFlow — Central</h2><small>Programador / suporte</small></div><button id="platformLogout" class="secondary">Sair</button></header><main id="platformContent"></main></div>
+
+<div id="app" class="app hidden">
+  <aside class="sidebar"><div class="brand"><img class="brand-logo" src="/logo.webp" alt="MenuFlow"><div><b>MenuFlow</b><small>GESTÃO RESTAURANTE</small></div></div>
+  <div class="nav-label">MENU PRINCIPAL</div><nav id="nav">
+    <button class="nav-item active" data-page="dashboard">▦ <span>Dashboard</span></button>
+    <button class="nav-item" data-page="products">▤ <span>Produtos</span></button>
+    <button class="nav-item" data-page="stock">▧ <span>Estoque</span></button>
+    <button class="nav-item" data-page="employees">♙ <span>Equipe</span></button>
+    <button class="nav-item" data-page="reports">▥ <span>Relatórios</span></button>
+    <button class="nav-item" data-page="payments">＄ <span>Caixa</span></button>
+    <button class="nav-item" data-page="kitchen">♨ <span>Produção da cozinha</span></button>
+  </nav><div class="sidebar-bottom"><div class="avatar">AD</div><div><b>Administrador</b><small>Gestor do restaurante</small></div><button id="logout" title="Sair">↪</button></div></aside>
+  <main class="main"><header class="topbar"><div><div class="eyebrow">PAINEL DE CONTROLE</div><h2 id="pageTitle">Dashboard</h2></div><div class="top-actions"><span class="status-dot"></span><span>Operação ativa</span><div class="top-avatar">AD</div></div></header>
+  <section id="content" class="content"></section><footer>MenuFlow <span>•</span> Sistema de Gestão para Restaurantes</footer></main>
+</div>
+<div id="modal" class="modal hidden"><div class="modal-card"><div class="modal-head"><h3 id="modalTitle">Adicionar</h3><button id="closeModal" class="icon-btn">✕</button></div><form id="modalForm"><div id="modalFields" class="form-grid"></div><div class="modal-actions"><button type="button" id="cancelModal" class="secondary">Cancelar</button><button class="primary">Salvar informações</button></div></form></div></div>
+<div id="signupModal" class="modal hidden"><div class="modal-card"><div class="modal-head"><h3 id="signupTitle">Cadastro</h3><button id="signupClose" class="icon-btn">✕</button></div><form id="signupForm"><div id="signupFields" class="form-grid"></div><div class="modal-actions"><button type="button" id="signupCancel" class="secondary">Cancelar</button><button class="primary">Enviar</button></div></form></div></div>
+<div id="toast" class="toast"></div>
+<script src="/app.js"></script>
+</body></html>
